@@ -17,6 +17,7 @@ Pin 19 - 3.3V | 3.3V
 
 You can do this with jumper wires to the programming header on the side of the Blue Pull.
 
+### Flash the image
 To program the image on Mac or Windows use [st-flash utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and run:
 
 `st-flash write debug/grbl-stm32.bin 0x08000000`
@@ -50,6 +51,10 @@ The compiled binary is inside `debug` directory
 ls debug
 grbl-stm32.bin  grbl-stm32.elf  grbl-stm32.map
 ```
+
+## Pinout and wiring
+
+TODO
 
 
 
