@@ -1,10 +1,8 @@
-# grbl stm32f103c8
-
-## Writing binary image to a board
+# Writing binary image to a board
 
 The simplest way to do this is on Mac or Windows is to use [st-link-v2 programer](https://www.st.com/en/development-tools/st-link-v2.html). You can buy it from one of the ST distributors for about $21 or you can get a clone from aliexpress or ebay for about $6. You can also use other stm32 programmer using similar steps as described.
 
-### Connect the programer
+## Connect the programer
 
 You need to wire 4 pins for the programmer to work:
 
@@ -19,7 +17,9 @@ Pin 19 - 3.3V | 3.3V
 
 You can do this with jumper wires to the programming header on the side of the Blue Pull.
 
-### Flash the image
+## Flash the image
+You can download the binary image from the [releases page](https://github.com/djabi/grbl_stm32f103c8/releases) or you can build your own following the steps latter in this page.
+
 To program the image on Mac or Windows use [st-flash utility](https://www.st.com/content/st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-programmers/stsw-link004.html) and run:
 
 `st-flash write debug/grbl-stm32.bin 0x08000000`
@@ -28,7 +28,7 @@ Alternatively you can use the user interface version on Windows. Mac version of 
 
 On Linux you will need to use PyOCD as the st-flash doesn't support Linux. If anyone wants to add Linux instructions here, send me a pull request and I'll merge them.
 
-## Building the binary
+# Building the binary
 
 TODO: Add dependency requirements
 
@@ -49,12 +49,13 @@ make
 ```
 
 The compiled binary is inside `debug` directory
+
 ```
 ls debug
 grbl-stm32.bin  grbl-stm32.elf  grbl-stm32.map
 ```
 
-## Pinout and wiring
+# Default Pinout
 
 The release image uses the following default pinout
 
