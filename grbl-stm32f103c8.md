@@ -1,3 +1,7 @@
+# GRBL version
+
+This fork is based on [grbl 1.1f build 20170801](https://github.com/gnea/grbl/releases/tag/v1.1f.20170801).
+
 # Writing binary image to a board
 
 The simplest way to do this is on Mac or Windows is to use [st-link-v2 programer](https://www.st.com/en/development-tools/st-link-v2.html). You can buy it from one of the ST distributors for about $21 or you can get a clone from aliexpress or ebay for about $6. You can also use other stm32 programmer using similar steps as described.
