@@ -15,6 +15,8 @@ Pin 9 - CLK | CLK
 Pin 7 - DIO | DIO
 Pin 19 - 3.3V | 3.3V
 
+![st-link-v2_pinout](https://github.com/djabi/grbl_stm32f103c8/blob/edge/wiki/st-link-v2_pinout.png)
+
 You can do this with jumper wires to the programming header on the side of the Blue Pull.
 
 ### Flash the image
@@ -54,7 +56,15 @@ grbl-stm32.bin  grbl-stm32.elf  grbl-stm32.map
 
 ## Pinout and wiring
 
-TODO
+The release image uses the following default pinout
+
+![grbl_stm32_pinout](https://github.com/djabi/grbl_stm32f103c8/blob/edge/wiki/grbl_stm32_pinout.png) 
+
+The pins are defined in [grbl/cpu_map.h](https://github.com/djabi/grbl_stm32f103c8/blob/edge/grbl/cpu_map.h) file. You can edit the definition and build a custom image if you need to.
+
+Happy hacking
+
+~djabi
 
 
 
